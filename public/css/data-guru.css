@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #080808;
+}
+
+/* CONTAINER */
+.container {
+    width: 98%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 153px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand h3 {
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: bold;
+}
+
+.logo {
+    width: 68px;
+    height: 60px;
+    position: relative;
+}
+
+.logo-line {
+    position: absolute;
+    width: 16px;
+    height: 58px;
+    background: #169c9a;
+    transform: rotate(-12deg);
+    left: 4px;
+    top: 0;
+    border-radius: 3px;
+}
+
+.logo-circle {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    background: #169c9a;
+    border-radius: 50%;
+    right: 4px;
+    top: 3px;
+}
+
+/* PEMBATAS */
+.separator {
+    width: 4px;
+    height: 28px;
+    background: #111;
+    margin: 0 20px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #111;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.menu a.active {
+    background: #1766c5;
+    color: white;
+    padding: 8px 30px;
+    border-radius: 25px;
+}
+
+/* SEARCH */
+.search {
+    width: 25px;
+    height: 25px;
+    margin-left: 20px;
+}
+
+.search svg {
+    width: 100%;
+    fill: none;
+    stroke: #111;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+}
+
+/* CONTENT */
+.content {
+    min-height: 512px;
+    background: #f3f6ff;
+    padding: 20px 35px 30px;
+}
+
+/* JUDUL DATA GURU */
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 12px;
+}
+
+.teacher-icon {
+    width: 102px;
+    height: 78px;
+}
+
+.teacher-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.heading-text h1 {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.heading-text p {
+    font-size: 21px;
+}
+
+/* TABEL */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+thead {
+    background: #8291b5;
+    color: white;
+}
+
+th {
+    height: 58px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+td {
+    height: 58px;
+    border: 1px solid #aeb9d0;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+tbody tr {
+    background: #f3f6ff;
+}
+
+/* LEBAR KOLOM */
+th:nth-child(1),
+td:nth-child(1) {
+    width: 15%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    width: 30%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+    width: 20%;
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+    width: 35%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+
+    .navbar {
+        height: auto;
+        min-height: 110px;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .separator {
+        display: none;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    th, td {
+        font-size: 16px;
+    }
+
+    .heading-text p {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .heading {
+        gap: 10px;
+    }
+
+    .teacher-icon {
+        width: 65px;
+    }
+
+    .heading-text h1 {
+        font-size: 22px;
+    }
+
+    .heading-text p {
+        font-size: 14px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
